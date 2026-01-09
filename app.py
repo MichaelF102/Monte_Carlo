@@ -5,9 +5,7 @@ from scipy.stats import qmc, norm
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-# -----------------------------------------------------------------------------
-# PAGE CONFIGURATION
-# -----------------------------------------------------------------------------
+
 st.set_page_config(
     page_title="Monte Carlo vs QMC",
     page_icon="🎲",
@@ -54,9 +52,7 @@ st.sidebar.write("Made By Michael Fernandes")
 # -----------------------------------------------------------------------------
 st.title("🎲 Monte Carlo vs. Quasi-Monte Carlo")
 
-# ==========================================
-# MODULE 1: VISUAL DISCREPANCY
-# ==========================================
+
 # ==========================================
 # MODULE 0: PROJECT OVERVIEW
 # ==========================================
@@ -602,3 +598,4 @@ elif app_mode == "6. Convergence Analysis":
         - **QMC (Blue):** The slope is strictly steeper, roughly **-1.0** (or even better), matching $O(1/N)$.
         - **Takeaway:** To achieve the same level of accuracy (error), QMC requires significantly fewer simulations than Standard Monte Carlo.
         """)
+
